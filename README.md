@@ -18,9 +18,9 @@ Data scientist in Toledo, Ohio. I build machine learning that has to survive con
 |---|---|
 | [**What's in a name**](https://muskansaraf.github.io/llm-label-bias/) | Interactive write-up of our paper on label bias in LLM judges. Swap the author names and watch the votes move by up to 50 points. |
 | [**toledo.directory**](https://toledo.directory/) | A live, searchable directory of Northwest Ohio tech companies. The code was built at work, so only the site is public. |
-| [**customer-lifetime-value**](https://github.com/Muskansaraf/customer-lifetime-value) | Predicting customer lifetime value for an auto insurer by combining retention, claims and premium models. Uses synthetic data. |
-| [**churn-and-segmentation**](https://github.com/Muskansaraf/churn-and-segmentation) | Bank churn classification and customer clustering, written up as notebooks. |
-| [**n8n-workflows**](https://github.com/Muskansaraf/n8n-workflows) | Small automations I actually use: a daily Slack reminder and a morning email digest. |
+| [**customer-lifetime-value**](https://github.com/Muskansaraf/Auto-LTV-predictive-model) | Predicting customer lifetime value for an auto insurer by combining retention, claims and premium models. Uses synthetic data. |
+| [**churn-and-segmentation**](https://github.com/Muskansaraf/data-science-portfolio-) | Bank churn classification and customer clustering, written up as notebooks. |
+| [**n8n-workflows**](https://github.com/Muskansaraf/Muskansaraf-n8n-workflows--) | Two starter scheduled workflows: a daily Slack standup prompt and a morning email. |
 
 Write-ups on my portfolio (the code is private or belongs to an employer): [RAG document assistant](https://personal-portfolio-orcin-seven-78.vercel.app/projects/rag-assistant) · [regime-aware forecasting](https://personal-portfolio-orcin-seven-78.vercel.app/projects/ml-pipeline) · [ML analytics platform](https://personal-portfolio-orcin-seven-78.vercel.app/projects/analytics-platform) · [multi-objective optimizer](https://personal-portfolio-orcin-seven-78.vercel.app/projects/optimizer) · [recommendation engine](https://personal-portfolio-orcin-seven-78.vercel.app/projects/recommendation-engine) · [deep learning research](https://personal-portfolio-orcin-seven-78.vercel.app/projects/deep-learning)
 

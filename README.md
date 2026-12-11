@@ -1,64 +1,41 @@
-<h1 align="center">Hi, I'm Muskan Saraf 👋</h1>
-<h3 align="center">Data Scientist · Machine Learning · Generative AI</h3>
+# Muskan Saraf
 
-<p align="center">
-  <a href="https://personal-portfolio-orcin-seven-78.vercel.app/">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/muskan-saraf">LinkedIn</a> ·
-  <a href="mailto:muskansaraf933@gmail.com">muskansaraf933@gmail.com</a> ·
-  Toledo, Ohio, USA
-</p>
+Data scientist in Toledo, Ohio. I build machine learning that has to survive contact with a factory floor: forecasting pipelines, digital twins, optimizers, and the dashboards and explanations that get people to trust them.
+
+[Portfolio](https://personal-portfolio-orcin-seven-78.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/muskan-saraf) · muskansaraf933@gmail.com
 
 ---
 
-### About me
+**Now:** Data Scientist at Actual Reality Technologies (since Aug 2024). Most of my time goes to a digital twin of a glass furnace. It's three chained XGBoost models over 700K+ rows and 60+ sensors that predict furnace behavior and throughput, running on Azure ML and Databricks with drift monitoring and scheduled retraining. On top of it sits an optimizer that recommends settings to use less energy without missing production targets.
 
-I'm a Data Scientist at **Actual Reality Technologies** (Aug 2024 – present) with an **MS in Computer Science** from the University of Toledo, where I spent two years as a Graduate Research Assistant and a semester as a Graduate Teaching Assistant.
+**Before:** MS in Computer Science at the University of Toledo. I spent two years as a research assistant (hardware security and anomaly detection) and a semester as a TA.
 
-I build machine learning that runs in production and that people actually trust: forecasting pipelines, digital twins, optimization engines and the dashboards and explanations around them. I also work on LLM applications (RAG, agent-ready tools) and have published research on bias in LLM evaluation.
+**Side interest:** how LLMs judge each other, and how easily that judgement is fooled.
 
-### What I've built
+## Things you can look at
 
-- **Glass manufacturing digital twin.** A 3-stage chained XGBoost pipeline on 700K+ rows and 60+ sensor features that predicts furnace behavior and throughput, deployed on Azure ML and Databricks with monitoring and retraining.
-- **What-if simulation and optimization.** Scenario comparisons against a baseline, plus Bayesian Optimization and a multi-objective engine that recommends settings to cut energy use while meeting production targets.
-- **Model serving and apps.** A Flask app serving on-demand predictions with SHAP explanations, a React analytics platform with drift (KS test, PSI) and anomaly detection, and a Streamlit energy optimization dashboard.
-- **CI/CD and MLOps.** GitHub Actions to Azure App Service with Entra ID / OIDC federated identity, Docker, MLflow experiment tracking and model registry, PySpark and Spark SQL on Databricks.
-- **Healthcare claims modeling.** Claim-denial and denial-reason models on ~10K de-identified claims, with root-cause data-quality work and patient-grouped cross-validation.
-- **LLM applications.** RAG document assistants (LangChain, ChromaDB, local LLMs), an agent-ready Python tool that combines several models to compute customer lifetime value, and a Flask app comparing OpenAI, Anthropic and Gemini.
-
-### Projects
-
-| Project | What it does | Stack |
-|---|---|---|
-| LLM Bias Evaluator | Compares OpenAI, Anthropic and Gemini for label-induced bias | Python, Flask, OpenAI & Anthropic APIs |
-| RAG Document Assistant | Question answering over documents with source citations | Python, LangChain, OpenAI, ChromaDB |
-| Regime-Aware Forecasting Pipeline | Finds operating regimes with K-Means, then a model and drift monitor per regime | Python, XGBoost, K-Means |
-| Production ML Analytics Platform | 700K+ rows with anomaly detection, drift monitoring and explainable AI | Python, XGBoost, Flask, React |
-| Multi-Objective Recommendation Engine | Slider-tuned priorities with ranked recommendations and live SHAP | Python, optimization, pandas |
-| Content Recommendation Engine | Hybrid collaborative + content-based recommender (matrix factorization) | Python, scikit-learn, SVD |
-| Customer Churn Prediction | End-to-end churn classifier with SHAP explanations | Python, XGBoost, SHAP |
-| Toledo Business Directory | Public searchable dashboard of Northwest Ohio companies ([toledo.directory](https://toledo.directory/)) | Python, SQL, data pipeline |
-| Deep Learning Research Suite | Multimodal hardware Trojan detection (PUF + side-channel) and medical image classifiers | Python, PyTorch, CNN, LSTM |
-
-### Skills
-
-**Languages:** Python, SQL, R (basics), JavaScript, Java and C++ (working knowledge)<br>
-**ML & statistics:** XGBoost, scikit-learn, PyTorch, CNNs/RNNs/LSTMs, regression, decision trees, clustering, anomaly detection, time series forecasting, hypothesis testing, experimental design<br>
-**Optimization & simulation:** Bayesian Optimization, multi-objective optimization, SciPy, what-if scenario analysis<br>
-**Generative AI:** LLM evaluation, prompt engineering, RAG, LangChain, LangGraph (working knowledge), ChromaDB, agent-ready tools<br>
-**MLOps & cloud:** Azure ML, Databricks (PySpark, Spark SQL), MLflow, Docker, Git, GitHub Actions, CI/CD, Azure App Service, AWS (S3, EC2, Glue, Athena)<br>
-**Data engineering:** ETL pipelines, Informatica, Azure Data Lake design (Bronze/Silver/Gold), Azure Data Factory, MySQL, PostgreSQL<br>
-**Apps & BI:** Flask, React, Streamlit, REST APIs, Power BI, Tableau, Excel, SHAP & Partial Dependence Plots
-
-### Publications
-
-| Title | Link |
+| | |
 |---|---|
-| Quantifying Label-Induced Bias in LLM Self- and Cross-Evaluations | [arXiv 2508.21164](https://arxiv.org/abs/2508.21164) |
-| Beyond Visualization: Decision Intelligence Through Iterative Dashboard Refinement | [arXiv 2510.27572](https://arxiv.org/abs/2510.27572) |
-| Hardware Trojan Detection with ML and PUF Analysis | [IEEE Xplore](https://ieeexplore.ieee.org/document/10609912) |
-| Deep Learning for Hardware Trojans: PUF Metrics and Side-Channel Observations | [IEEE Xplore](https://ieeexplore.ieee.org/document/11137155) |
-| Skin Disease Prediction Using Image Analysis | Google Scholar |
+| [**What's in a name**](https://muskansaraf.github.io/llm-label-bias/) | Interactive write-up of our paper on label bias in LLM judges. Swap the author names and watch the votes move by up to 50 points. |
+| [**toledo.directory**](https://toledo.directory/) | A live, searchable directory of Northwest Ohio tech companies. The code was built at work, so only the site is public. |
+| [**customer-lifetime-value**](https://github.com/Muskansaraf/customer-lifetime-value) | Predicting customer lifetime value for an auto insurer by combining retention, claims and premium models. Uses synthetic data. |
+| [**churn-and-segmentation**](https://github.com/Muskansaraf/churn-and-segmentation) | Bank churn classification and customer clustering, written up as notebooks. |
+| [**n8n-workflows**](https://github.com/Muskansaraf/n8n-workflows) | Small automations I actually use: a daily Slack reminder and a morning email digest. |
+
+Write-ups on my portfolio (the code is private or belongs to an employer): [RAG document assistant](https://personal-portfolio-orcin-seven-78.vercel.app/projects/rag-assistant) · [regime-aware forecasting](https://personal-portfolio-orcin-seven-78.vercel.app/projects/ml-pipeline) · [ML analytics platform](https://personal-portfolio-orcin-seven-78.vercel.app/projects/analytics-platform) · [multi-objective optimizer](https://personal-portfolio-orcin-seven-78.vercel.app/projects/optimizer) · [recommendation engine](https://personal-portfolio-orcin-seven-78.vercel.app/projects/recommendation-engine) · [deep learning research](https://personal-portfolio-orcin-seven-78.vercel.app/projects/deep-learning)
+
+## Papers
+
+- **Quantifying Label-Induced Bias in LLM Self- and Cross-Evaluations** (2025): [arXiv](https://arxiv.org/abs/2508.21164) · [interactive](https://muskansaraf.github.io/llm-label-bias/)
+- **Beyond Visualization: Decision Intelligence Through Iterative Dashboard Refinement** (2025): [arXiv](https://arxiv.org/abs/2510.27572)
+- **Deep Learning for Hardware Trojans: PUF Metrics and Side-Channel Observations** (IEEE): [link](https://ieeexplore.ieee.org/document/11137155)
+- **Hardware Trojan Detection with ML and PUF Analysis** (IEEE): [link](https://ieeexplore.ieee.org/document/10609912)
+- **Skin Disease Prediction Using Image Analysis**
+
+## Tools I reach for
+
+Python and SQL every day. XGBoost, scikit-learn, PyTorch, SHAP. Azure ML, Databricks (PySpark), MLflow, Docker, GitHub Actions. Flask, React and Streamlit when a model needs a front end. LangChain and ChromaDB for RAG work.
 
 ---
 
-<p align="center">Open to Data Scientist, ML Engineer and AI Engineer roles anywhere in the US.</p>
+Open to data scientist, ML engineer and AI engineer roles in the US. The fastest way to reach me is email.

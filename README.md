@@ -20,11 +20,12 @@ Data scientist in Toledo, Ohio. I build machine learning that has to survive con
 | [**Multi-objective recommender**](https://muskansaraf-optimizer-demo.hf.space) | Live demo. Weigh cost, quality, speed and risk with sliders and watch the rankings re-sort, with a SHAP chart for each pick. |
 | [**Content recommender**](https://muskansaraf-recommendation-engine.hf.space) | Live demo. A hybrid of SVD and content features that explains each suggestion. |
 | [**toledo.directory**](https://toledo.directory/) | A live, searchable directory of Northwest Ohio tech companies. The code was built at work, so only the site is public. |
+| [**rag-assistant-demo**](https://github.com/Muskansaraf/rag-assistant-demo) | Ask questions of your PDFs and get answers that cite the page. Runs with no API key, with measured retrieval quality and the failures explained. |
 | [**customer-lifetime-value**](https://github.com/Muskansaraf/Auto-LTV-predictive-model) | Predicting customer lifetime value for an auto insurer by combining retention, claims and premium models. Uses synthetic data. |
 | [**churn-and-segmentation**](https://github.com/Muskansaraf/data-science-portfolio-) | Bank churn classification and customer clustering, written up as notebooks. |
 | [**n8n-workflows**](https://github.com/Muskansaraf/Muskansaraf-n8n-workflows--) | Two starter scheduled workflows: a daily Slack standup prompt and a morning email. |
 
-Work on employer data that I can describe but not share (furnace digital twin, ML analytics platform, regime-aware forecasting, a RAG assistant) is written up on [my portfolio](https://personal-portfolio-orcin-seven-78.vercel.app/#work).
+Work on employer data that I can describe but not share (furnace digital twin, ML analytics platform, regime-aware forecasting) is written up on [my portfolio](https://personal-portfolio-orcin-seven-78.vercel.app/#work).
 
 ## Papers
 
